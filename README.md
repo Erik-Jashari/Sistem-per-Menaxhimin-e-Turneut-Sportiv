@@ -2,10 +2,6 @@
 
 A full-stack platform for organizing, managing, and publicly tracking sports tournaments. The project includes an admin panel, an organizer panel, a referee panel, and public-facing pages for viewers.
 
-## Live Demo
-
-🔗 https://sistem-per-menaxhimin-e-turneut-sportiv-3gei-g8zrsjj9x.vercel.app
-
 ## Overview
 
 The application helps manage the main lifecycle of a sports tournament:
